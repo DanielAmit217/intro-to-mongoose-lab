@@ -41,7 +41,8 @@ async function main() {
       else if (render === "5") {
         console.log("exiting...");
         running = false;
-        mongoose.disconnect();
+        // mongoose.disconnect();
+        mongoose.connection.close();
       }
     }
   } catch (err) {
